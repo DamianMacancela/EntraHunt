@@ -34,5 +34,8 @@ You can provision an unattended app registration using the included script:
 ```
 Then grant Admin Consent for `AuditLog.Read.All`, `Directory.Read.All`, and `MailboxSettings.Read`.
 
-### License
-MIT
+### Case Studies
+* [CS-01: Microsoft Entra ID Cross-Signal Account Takeover (`SI004` + `IR001` / `IR003` -> `COR001`)](case-studies/CS-01_EntraID_CrossSignal_Account_Takeover.md)
+
+### Security & License
+See [SECURITY.md](SECURITY.md) and MIT [LICENSE](LICENSE).
